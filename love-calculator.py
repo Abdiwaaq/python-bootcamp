@@ -1,0 +1,32 @@
+print("Welcome to love calculator!")
+name1 = input("What is your name?\n")
+name2 = input("What is their name?\n")
+
+both_name = name1.lower() + name2.lower()
+
+t = both_name.count("t")
+r = both_name.count("r")
+u = both_name.count("u")
+e = both_name.count("e")
+
+true = t + r +u + e
+
+l = both_name.count("l")
+o = both_name.count("o")
+v = both_name.count("v")
+
+love = l + o + v + e
+
+true_str = str(true)
+love_str = str(love)
+result_str = true_str + love_str
+
+result = int(result_str)
+
+if result < 10 or result > 90:
+    print(f"your score is {result}, you go together like coke and mentos.")
+elif result > 40 and result < 50:
+    print(f"your score is {result}, you are alright together.")
+else:
+    print(f"your score is {result}.")
+    
